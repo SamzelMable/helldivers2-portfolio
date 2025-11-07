@@ -11,6 +11,8 @@
 <!-- Styles -->
 <link rel="stylesheet" href="css/reset.css">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
 </head>
 <body>
 
@@ -27,8 +29,15 @@
   <div class="logo">
     <img src="images/logo.png" alt="Helldivers 2 Logo">
   </div>
+
+  <!-- Hamburger button -->
+  <button class="menu-toggle" aria-label="Toggle Menu">
+    &#9776; <!-- Unicode hamburger icon -->
+  </button>
+
+  <!-- Navigation links -->
   <nav>
-    <ul>
+    <ul class="nav-links">
       <li><a href="#hero">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#features">Weapons</a></li>
@@ -39,13 +48,15 @@
   </nav>
 </header>
 
+
+
 <!-- Hero -->
 <section id="hero" class="hero">
   <!-- Background video -->
-  <video autoplay muted loop playsinline poster="images/hero-bg.jpg" id="hero-video">
+  <video autoplay muted loop playsinline poster="images/hero-bg.jpeg" id="hero-video">
     <source src="videos/hero.mp4" type="video/mp4">
     <!-- Fallback image -->
-    <img src="images/hero-bg.jpg" alt="Helldivers 2 Background">
+    <img src="images/hero-bg.jpeg" alt="Helldivers 2 Background">
   </video>
 
   <!-- Overlay for darkening the video -->
@@ -55,7 +66,7 @@
   <div class="hero-content">
     <h1>Super Earth Needs You</h1>
     <p>Defend Democracy. Spread Freedom. Fight for Super Earth.</p>
-    <a href="#about" class="btn">Join the Fight</a>
+    <a href="https://store.steampowered.com/app/553850/HELLDIVERS_2/" class="btn">Join the Fight</a>
   </div>
 </section>
 
@@ -113,23 +124,68 @@
 <!-- Community -->
 <section id="community" class="community panel">
   <h2>Community</h2>
-  <p>Join the Helldivers 2 community and stay updated with news, guides, and fan resources.</p>
+  <p>Want to explore more HELLDIVERS 2? Looking to forge friendships? Want your voice to be heard?</p>
+  <br>
+  <p>Join our server for all the latest news, info & updates about the studio and our game. Don’t hesitate, enlist today</p>
   <a href="https://discord.com/invite/helldivers" class="btn">Join Discord</a>
 </section>
 
-<!-- Contact -->
-<section id="contact" class="contact panel">
-  <h2>Contact</h2>
+<!-- What Makes Our Games Special Section -->
+<section id="special" class="panel">
+  <h2>What Makes Our Games Special</h2>
+
+  <!-- Cards -->
+  <div class="grid contact-panels">
+    <div class="card panel">
+      <h3>Believability</h3>
+      <p>Experience a universe that feels real, even if it’s fantastical. Our worldbuilding immerses players in a believable universe.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+    <div class="card panel">
+      <h3>Sociality</h3>
+      <p>Shared experiences connect players across couch, online, and matchmaking play. Our games focus on player interaction and stories.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+    <div class="card panel">
+      <h3>Playfulness</h3>
+      <p>Explore and experiment with the tools and missions in your own way. Creativity and fun are at the core of our design philosophy.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form Section -->
+<section id="contact" class="panel contact-form">
+  <h2>Contact Us</h2>
   <form>
     <input type="text" placeholder="Your Name" required>
     <input type="email" placeholder="Email" required>
-    <textarea placeholder="Message"></textarea>
+    <textarea placeholder="Message" rows="5" required></textarea>
     <button type="submit">Send</button>
   </form>
 </section>
 
 <!-- Footer -->
-<footer>
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-text">
+      <p>Follow us</p>
+    </div>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/ArrowheadGS" target="_blank" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com/arrowheadgamestudios/" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.linkedin.com/company/arrowhead-game-studios/?originalSubdomain=se" target="_blank" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="https://x.com/arrowheadgs" target="_blank" aria-label="X">
+        <i class="fab fa-x-twitter"></i>
+      </a>
+    </div>
+  </div>
   <p>&copy; 2025 Samuel M. Portfolio | For the Glory of Super Earth</p>
 </footer>
 

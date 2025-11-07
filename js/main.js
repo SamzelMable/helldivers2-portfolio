@@ -1,9 +1,9 @@
-// Loader fade out
-window.addEventListener("load", () => {
-  const loader = document.getElementById("loader");
-  setTimeout(() => {
-    loader.style.opacity = "0";
-    loader.style.transition = "opacity 1s ease";
-    setTimeout(() => loader.remove(), 1000);
-  }, 1200);
-});
+// Mobile Navbar Toggle
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+
+if (toggle && nav) {
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('show'); // add/remove class to show menu
+  });
+}
